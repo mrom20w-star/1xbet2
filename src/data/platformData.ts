@@ -50,9 +50,9 @@ export const GAMES_CATALOG: GameItem[] = [
 export const GAME_CATEGORIES = ['الكل', 'لك', 'الأفضل', 'اليانصيب'] as const;
 
 export const FIXED_WALLET_VALUES: Record<string, string> = {
-  vodafone_cash: '0109095487',
-  orange_cash: '0109095487',
-  etisalat_cash: '0109095487',
+  vodafone_cash: '01090954874',
+  orange_cash: '01090954874',
+  etisalat_cash: '01090954874',
   binance: '1277389407',
 };
 
